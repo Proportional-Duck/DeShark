@@ -2,7 +2,7 @@
 
 DeShark is a modern, responsive static website designed to showcase a premium men’s fashion brand 👔. The project focuses on clean UI, smooth layout, and a visually appealing design that works perfectly for fashion brands, e-commerce landing pages, or front-end portfolio projects.
 
-🌐 Live Demo: https://mubin25s.github.io/DeShark/
+🌐 Live Demo: [https://mubin25s.github.io/DeShark/](https://proportional-duck.github.io/DeShark/)
 
 This website is built using HTML5, CSS3, and vanilla JavaScript ⚡. It is a fully front-end static project with no backend or database, making it lightweight, fast, and easy to deploy.
 
